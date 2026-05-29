@@ -1,0 +1,14 @@
+output_type,variant_scorer,n_rows
+ATAC,"CenterMaskScorer(requested_output=ATAC, width=501, aggregation_type=ACTIVE_SUM)",18
+ATAC,"CenterMaskScorer(requested_output=ATAC, width=501, aggregation_type=DIFF_LOG2_SUM)",18
+CAGE,"CenterMaskScorer(requested_output=CAGE, width=501, aggregation_type=ACTIVE_SUM)",188
+CAGE,"CenterMaskScorer(requested_output=CAGE, width=501, aggregation_type=DIFF_LOG2_SUM)",188
+CHIP_HISTONE,"CenterMaskScorer(requested_output=CHIP_HISTONE, width=2001, aggregation_type=ACTIVE_SUM)",183
+CHIP_HISTONE,"CenterMaskScorer(requested_output=CHIP_HISTONE, width=2001, aggregation_type=DIFF_LOG2_SUM)",183
+CHIP_TF,"CenterMaskScorer(requested_output=CHIP_TF, width=501, aggregation_type=ACTIVE_SUM)",127
+CHIP_TF,"CenterMaskScorer(requested_output=CHIP_TF, width=501, aggregation_type=DIFF_LOG2_SUM)",127
+CONTACT_MAPS,ContactMapScorer(),8
+DNASE,"CenterMaskScorer(requested_output=DNASE, width=501, aggregation_type=ACTIVE_SUM)",67
+DNASE,"CenterMaskScorer(requested_output=DNASE, width=501, aggregation_type=DIFF_LOG2_SUM)",67
+RNA_SEQ,GeneMaskActiveScorer(requested_output=RNA_SEQ),510
+RNA_SEQ,GeneMaskLFCScorer(requested_output=RNA_SEQ),510
